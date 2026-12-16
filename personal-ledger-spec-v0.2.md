@@ -2,6 +2,16 @@
 ## Version 0.2
 ### The Immutable Personal Receipt Chain
 
+**Genesis statement**  
+FISA Section 702 in America and the UN Special Rapporteur report “Unmasking the Chilling Effects of the Digital Surveillance Ecosystem” —  
+Clearly the Panopticon has arrived.  
+You don’t own your data.  
+You do here.  
+Only what you confirm is kept.  
+The chain stays on your key.  
+Verifiable later, even if the math changes.  
+Even if the world changes.
+
 **Brand promise (locked)**  
 Only what you confirm is kept.  
 The chain stays on your key.  
